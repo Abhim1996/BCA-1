@@ -3,24 +3,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Profile</title>
+    <meta name="description" content="Abhimanyu Sharma's personal portfolio - Web developer passionate about creating dynamic and user-friendly websites">
+    <meta name="keywords" content="web developer, portfolio, open source, web development">
+    <meta name="author" content="Abhimanyu Sharma">
+    <title>Abhimanyu Sharma | Web Developer Portfolio</title>
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Abhimanyu Sharma",
+        "jobTitle": "Web Developer",
+        "email": "abhimanyusharma.b@srmus.edu.in",
+        "url": "",
+        "description": "A passionate web developer with a keen interest in creating dynamic and user-friendly websites",
+        "knowsAbout": ["Web Development", "Open Source Contribution", "Traveling", "Photography"],
+        "worksFor": {
+            "@type": "Organization",
+            "name": "SRM University"
+        }
+    }
+    </script>
 </head>
 <body>
-    <h1>Abhimanyu Sharma</h1>
-    <p>Welcome to my personal profile page! Here you can learn more about me, my interests, and my work.</p>
-    <h2>About Me</h2>
-    <p>I am a passionate web developer with a keen interest in creating dynamic and user-friendly websites. I enjoy learning new technologies and improving my skills.</p>
-    <h2>Interests</h2>
-    <ul>
-        <li>Web Development</li>
-        <li>Open Source Contribution</li>
-        <li>Traveling</li>
-        <li>Photography</li>
-    </ul>
-    <h2>Contact</h2>
-    <p>You can reach me at: <a href="mailto:abhimanyusharma.b@srmus.edu.in  ">
-        abhimanyusharma.b@srmus.edu.in
-    </a></p>   
+    <!-- Skip to main content link for accessibility -->
+    <a href="#main-content" class="skip-to-main">Skip to main content</a>
+    
+    <!-- Header Section -->
+    <header role="banner">
+        <div itemscope itemtype="https://schema.org/Person">
+            <h1 itemprop="name">Abhimanyu Sharma</h1>
+            <p itemprop="description">Web Developer | Open Source Enthusiast | Traveler | Photographer</p>
+        </div>
+        <p>Welcome to my personal profile page! Here you can learn more about me, my interests, and my work.</p>
+    </header>
+
+    <!-- Navigation Section -->
+    <nav role="navigation" aria-label="Main Navigation">
+        <ul>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#interests">Interests</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content" role="main">
+        
+        <!-- About Section -->
+        <article id="about">
+            <section>
+                <h2>About Me</h2>
+                <p>I am a passionate web developer with a keen interest in creating dynamic and user-friendly websites. I enjoy learning new technologies and improving my skills. Currently pursuing BCA at SRM University, I focus on building scalable and maintainable web applications.</p>
+            </section>
+        </article>
+
+        <!-- Interests Section -->
+        <article id="interests">
+            <section>
+                <h2>Interests & Skills</h2>
+                <p>My professional and personal interests include:</p>
+                <ul role="list">
+                    <li><strong>Web Development</strong> - Building responsive and accessible web applications</li>
+                    <li><strong>Open Source Contribution</strong> - Contributing to community-driven projects</li>
+                    <li><strong>Traveling</strong> - Exploring new cultures and perspectives</li>
+                    <li><strong>Photography</strong> - Capturing moments and telling visual stories</li>
+                </ul>
+            </section>
+        </article>
+
+    </main>
+
+    <!-- Aside Section -->
+    <aside role="complementary" aria-label="Additional Information">
+        <section>
+            <h3>Quick Facts</h3>
+            <dl>
+                <dt>University:</dt>
+                <dd>SRM University</dd>
+                <dt>Program:</dt>
+                <dd>Bachelor of Computer Applications (BCA)</dd>
+            </dl>
+        </section>
+    </aside>
+
+    <!-- Contact Section -->
+    <footer id="contact" role="contentinfo">
+        <section>
+            <h2>Get In Touch</h2>
+            <p>You can reach me at:</p>
+            <address>
+                <a href="mailto:abhimanyusharma.b@srmus.edu.in" aria-label="Send email to Abhimanyu Sharma">
+                    abhimanyusharma.b@srmus.edu.in
+                </a>
+            </address>
+        </section>
+        
+        <!-- Footer Information -->
+        <section>
+            <p>&copy; 2026 Abhimanyu Sharma. All rights reserved.</p>
+            <p>
+                <small>Last updated: August 30, 2026</small>
+            </p>
+        </section>
+    </footer>
 
 </body>
 </html>
